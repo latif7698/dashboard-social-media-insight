@@ -1,0 +1,9 @@
+platform,account_id,content_id,comment_id,created_at,text
+instagram,ig_demo,A,C01,2026-12-02T09:02:00+07:00,LINK!
+instagram,ig_demo,A,C02,2026-12-02T10:02:00+07:00,Harga berapa kak?
+instagram,ig_demo,A,C03,2026-12-02T11:02:00+07:00,Jangan kirim link ya.
+instagram,ig_demo,A,C04,2026-12-02T12:02:00+07:00,Blink efeknya keren
+instagram,ig_demo,B,C05,2026-12-03T10:02:00+07:00,"Kak, link yang ukuran M?"
+instagram,ig_demo,B,C06,2026-12-03T10:06:00+07:00,Harga untuk ukuran L berapa?
+instagram,ig_demo,B,C07,2026-12-04T13:03:00+07:00,Stok hitam masih ada?
+instagram,ig_demo,B,C08,2026-12-05T16:05:00+07:00,Warnanya bagus

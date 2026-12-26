@@ -1,0 +1,6 @@
+source,affiliate_account,item_id,revision,tracking_code,status,currency,amount,ordered_at,paid_at
+shopee,aff_demo,E01,1,TAS_A,paid,IDR,15000,2026-12-02,2026-12-06
+shopee,aff_demo,E02,1,TAS_B,paid,IDR,30000,2026-12-03,2026-12-06
+shopee,aff_demo,E03,1,TAS_B,paid,IDR,15000,2026-12-04,2026-12-07
+shopee,aff_demo,E04,1,TAS_B,estimated,IDR,20000,2026-12-05,
+shopee,aff_demo,E05,1,,paid,IDR,10000,2026-12-05,2026-12-07

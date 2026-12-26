@@ -1,0 +1,3 @@
+population,period_start,period_end,dimension,bucket,value,unit
+followers,2026-12-02T00:00:00+07:00,2026-12-03T00:00:00+07:00,country,ID,75,percent
+followers,2026-12-02T00:00:00+07:00,2026-12-03T00:00:00+07:00,country,OTHER,25,percent

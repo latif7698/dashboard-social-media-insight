@@ -1,0 +1,3 @@
+platform,account_id,content_id,title,published_at,captured_at,views,reach,likes,comments_count,shares,saves,tracking_code
+instagram,ig_demo,A,Unboxing tas,2026-12-02T09:00:00+07:00,2026-12-08T09:00:00+07:00,12000,8000,350,80,30,20,TAS_A
+instagram,ig_demo,B,Panduan ukuran,2026-12-03T10:00:00+07:00,2026-12-08T09:00:00+07:00,5000,4000,280,60,40,20,TAS_B

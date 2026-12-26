@@ -1,0 +1,29 @@
+﻿Tugas,ID,Minggu,Area,Jam,Dependensi,Acuan,Kriteria selesai,Status
+Wawancarai tiga calon pengguna dan ukur waktu rekap,T01,1,Riset,4,,BR-01,Tiga alur dan baseline waktu tercatat,Belum mulai
+Periksa akses Instagram dan satu laporan afiliasi,T02,1,Akses,4,,BR-03,Catat izin yang ada dan keputusan CSV jika akses tertunda,Belum mulai
+Pilih alur utama dan definisi sukses pilot,T03,1,Produk,2,"T01, T02",BR-02,Satu keputusan pengguna dan cara mengukurnya disepakati,Belum mulai
+Uji sketsa tiga layar dengan peserta,T04,2,UX,4,T03,FR-07,Peserta bisa memilih konten dan menjelaskan alasannya,Belum mulai
+Petakan kolom sumber ke CSV internal,T05,2,Data,4,T02,FR-02,Contoh anonim dan pemetaan status lengkap,Belum mulai
+Kunci data simulasi dan hasil hitung manual,T06,2,QA,2,T05,FR-03,Rasio 6% dan 10% serta kas Rp70000 bisa direproduksi,Belum mulai
+Inisialisasi FastAPI PostgreSQL Vite dan migrasi,T07,3,Backend,4,T05,FR-01,Skema dapat dibuat ulang dari basis data kosong,Belum mulai
+Buat sesi pemilik dan uji isolasi data,T08,3,Akses,3,T07,FR-01,Sesi tanpa hak ditolak dan logout berfungsi,Belum mulai
+Implementasikan validasi CSV dan pratinjau,T09,3,Data,3,T07,FR-02,Kesalahan menampilkan baris dan kolom,Belum mulai
+Buat commit transaksi dan kunci unik pada masing-masing sumber,T10,4,Data,5,"T08, T09",FR-02,Impor ulang aman dan konflik versi terdeteksi,Belum mulai
+Hubungkan formulir unggah pratinjau dan konfirmasi,T11,4,UI,3,T10,FR-02,Tiga jenis data bisa diimpor tanpa terminal,Belum mulai
+Uji berkas rusak duplikat dan pembatalan,T12,4,QA,2,T11,FR-02,Tidak ada perubahan parsial,Belum mulai
+Buat kueri snapshot terakhir dan filter tanggal,T13,5,Backend,4,T10,FR-03,Nilai kosong dan nol dibedakan,Belum mulai
+Bangun ringkasan konten dan detail per unggahan,T14,5,UI,4,T13,FR-03,Konten A dan B menampilkan angka yang sesuai,Belum mulai
+Uji periode WIB dan pembagi nol,T15,5,QA,2,T14,FR-03,Batas hari benar dan rasio tidak sah disembunyikan,Belum mulai
+Terapkan aturan frasa pengecualian dan prioritas,T16,6,Backend,4,T12,FR-05,C01 C02 C05 C06 C07 cocok,Belum mulai
+Susun antrean koreksi label dan penyimpanan status,T17,6,UI,4,T16,FR-04,Satu komentar satu tugas aktif dan status tidak hilang,Belum mulai
+Siapkan pratinjau dan tombol salin draf,T18,6,UI,2,T17,FR-05,Variabel yang belum terisi memblokir salin dan tidak ada pesan keluar,Belum mulai
+Rekap per status mata uang dan tautan unik,T19,7,Backend,5,T10,FR-06,Selisih rekonsiliasi nol dan revisi E04 berlaku sekali,Belum mulai
+Buat layar penghasilan dan rincian bukti,T20,7,UI,3,T19,FR-06,Rp10000 terpisah tanpa atribusi,Belum mulai
+Simpan keputusan dan tanggal tinjauan,T21,7,UI,2,"T14, T17",FR-07,Data dapat dibuka ulang dan ditandai selesai,Belum mulai
+Uji alur penuh dari impor sampai keputusan,T22,8,QA,4,"T15, T18, T20, T21",FR-07,Semua kasus pokok di halaman QA lolos,Belum mulai
+Uji akses hapus cadangan dan pemulihan,T23,8,QA,4,T22,FR-01,Isolasi data dan pemulihan terbukti,Belum mulai
+Siapkan demo dan formulir observasi,T24,8,Riset,2,T23,BR-01,Tiga jadwal sesi dan data simulasi siap,Belum mulai
+Jalankan pilot minggu pertama,T25,9,Riset,6,T24,BR-02,Waktu tugas kesalahan dan keputusan tercatat,Belum mulai
+Perbaiki hambatan yang paling sering terjadi,T26,9,Produk,4,T25,BR-01,Tugas yang tersendat diuji ulang,Belum mulai
+Ulangi sesi dan ukur penggunaan kembali,T27,10,Riset,6,T26,BR-04,Bandingkan dua minggu per peserta,Belum mulai
+Putuskan lanjut perbaiki atau hentikan,T28,10,Produk,4,T27,BR-03,Catat alasan dan fitur lanjutan yang dipilih,Belum mulai
