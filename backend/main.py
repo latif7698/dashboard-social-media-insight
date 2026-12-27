@@ -1,6 +1,6 @@
-def main():
-    print("Hello from backend!")
+from fastapi import FastAPI
 
+from app.health import router as health_router
 
-if __name__ == "__main__":
-    main()
+app = FastAPI(title="Social Monitor")
+app.include_router(health_router, prefix="/api/v1")

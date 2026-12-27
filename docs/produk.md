@@ -12,4 +12,6 @@ Pemilik akun ingin menentukan konten yang berkembang, mengenali audiens dan memb
 
 ## Sesudah MVP
 
-Uji sumber tambahan satu per satu sesuai kebutuhan pengguna. Pertahankan definisi khas YouTube, Threads, X, Facebook, TikTok Shop dan Shopee. Periksa akses analitik nontransaksi masing-masing. Jangan menganggap semua sumber mendukung komentar atau demografi. Bandingkan klasifikasi aturan dengan TF-IDF + regresi logistik pada data berlabel yang diizinkan. Pisahkan data uji per konten dan waktu, ukur macro-F1 dan kesalahan per tema sebelum mencoba model bahasa. Pembuatan caption, SEO, pengiriman pesan dan monetisasi di luar cakupan.
+Instagram (akun Professional sebagai kandidat pertama), Facebook, YouTube, TikTok, Threads dan X/Twitter adalah kandidat. Shopee hanya dipertimbangkan untuk performa konten sosial yang diizinkan. Sebelum integrasi, verifikasi jenis akun, izin, definisi metrik, kuota dan retensi pada API resmi dengan akun uji berizin. Fixture menunjukkan kontrak internal, bukan bukti ketersediaan metrik platform.
+
+Klasifikasi MVP menggunakan kamus deterministik. Pelatihan maupun inferensi ML/DL berada di luar MVP. Eksperimen mendatang dapat membandingkan aturan dengan TF-IDF dan regresi logistik di Google Colab memakai data berizin, pemisahan per konten dan waktu, macro-F1 serta analisis kesalahan per tema. Afiliasi, transaksi, pendapatan, pembuatan caption dan otomasi pemasaran berada di luar cakupan v2.
