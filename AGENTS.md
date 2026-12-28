@@ -58,3 +58,17 @@ Codex:
 - Automated tests
 - Data pipeline implementation
 - Integration and error handling
+
+## Git Workflow
+
+- Work on the existing task branch.
+- Inspect git status before modifying files.
+- Preserve user changes and existing commits.
+- Do not create branches unnecessarily.
+- Never commit secrets, .env files, or credentials.
+- Keep commits focused on one logical change.
+- Run relevant tests before committing.
+- Do not commit or push automatically without owner approval.
+- Never force-push or rewrite shared history without approval.
+- Use Conventional Commits.
+- Report changed files and test results.
